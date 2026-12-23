@@ -25,7 +25,6 @@ build_download_url() {
 # 下载地址
 DOWNLOAD_URL=$(build_download_url)
 INSTALL_DIR="/etc/flux_agent"
-COUNTRY="CN"
 DOWNLOAD_URL="https://gh.monlor.com/${DOWNLOAD_URL}"
 
 
